@@ -4,6 +4,15 @@
     <title>Amber</title>
     <!-- items -->
     <item>
+      <title>Amber 0.4.1</title>
+      <pubDate>Mon, 07 Dec 2026 04:22:30 -0500</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>All Clear shows the gem large and what else is waiting; the triage buttons line up.</p>]]></description>
+      <enclosure url="https://github.com/billmcauliff/amber-ui-releases/releases/download/v0.4.1/Amber-0.4.1.zip" type="application/octet-stream" sparkle:edSignature="G9fzZkwkC2O3ZdAZbmzplzt//79/MwVW1PvUl87Wn7i65UfHy4w48YRTthoruC5Es/ox65s1wzNxRdoD4Lh0AA==" length="4881800" />
+    </item>
+    <item>
       <title>Amber 0.4.0</title>
       <pubDate>Sun, 06 Dec 2026 22:37:02 -0500</pubDate>
       <sparkle:version>4</sparkle:version>

@@ -4,6 +4,15 @@
     <title>Amber</title>
     <!-- items -->
     <item>
+      <title>Amber 0.5.0</title>
+      <pubDate>Wed, 09 Dec 2026 21:55:29 -0500</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Use Amber from another Mac over SSH (Settings ▸ Amber ▸ Another Mac over SSH), with a banner if it can&#x27;t be reached. Settings is now split into General, Explain and Amber panes so it fits on the screen.</p>]]></description>
+      <enclosure url="https://github.com/billmcauliff/amber-ui-releases/releases/download/v0.5.0/Amber-0.5.0.zip" type="application/octet-stream" sparkle:edSignature="T3+EkADT1yE/ur2jPC6IItXbGKCsxApa2xAPqzdpPfK+O2EMiWHPBCg5hLSAvpvJgHUiKjymzXbg5/NcWBXKDw==" length="4939225" />
+    </item>
+    <item>
       <title>Amber 0.4.1</title>
       <pubDate>Mon, 07 Dec 2026 04:22:30 -0500</pubDate>
       <sparkle:version>5</sparkle:version>

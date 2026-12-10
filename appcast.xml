@@ -4,6 +4,15 @@
     <title>Amber</title>
     <!-- items -->
     <item>
+      <title>Amber 0.5.1</title>
+      <pubDate>Wed, 09 Dec 2026 22:36:04 -0500</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Still Broken and It Works look like proper buttons again: Still Broken is white, It Works is amber, and both have an edge and shadow.</p>]]></description>
+      <enclosure url="https://github.com/billmcauliff/amber-ui-releases/releases/download/v0.5.1/Amber-0.5.1.zip" type="application/octet-stream" sparkle:edSignature="Tdr+ll0RBTFzkNmVdVK2KlwuTiaLa9hDfOWfQenLWe+f309gTgf8yWvsBvSTXClc4zO0fk4dyKlqjyesFxLDBg==" length="4943593" />
+    </item>
+    <item>
       <title>Amber 0.5.0</title>
       <pubDate>Wed, 09 Dec 2026 21:55:29 -0500</pubDate>
       <sparkle:version>6</sparkle:version>

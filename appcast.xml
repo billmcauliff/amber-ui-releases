@@ -4,6 +4,15 @@
     <title>Amber</title>
     <!-- items -->
     <item>
+      <title>Amber 0.6.0</title>
+      <pubDate>Fri, 11 Dec 2026 21:26:30 -0500</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Explain any part of a bug: Explain These Steps under How to check, Explain This History in History, or select words and right-click Explain This to Me. The Verify and Reproduce buttons line up on the left, and the box for what you saw is roomy instead of one cramped line.</p>]]></description>
+      <enclosure url="https://github.com/billmcauliff/amber-ui-releases/releases/download/v0.6.0/Amber-0.6.0.zip" type="application/octet-stream" sparkle:edSignature="EujGjb+kmx0Tm/ie+5wAynmEJhi/GsKgFv0YoHvCNke3uGrEmm58zYs8NLT7frhmcFzmraEqq3YCBEd9NinmAA==" length="4969024" />
+    </item>
+    <item>
       <title>Amber 0.5.1</title>
       <pubDate>Wed, 09 Dec 2026 22:36:04 -0500</pubDate>
       <sparkle:version>7</sparkle:version>
